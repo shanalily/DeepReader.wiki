@@ -14,3 +14,8 @@ Download [Qt Creator version 4.5](https://www.qt.io/download/) and [Poppler Qt5]
 ## **How can you contribute?**
 
 If you're looking to get involved with DeepReader first take a look at open issues. If there are any open issues you are welcome to contribute! In addition if you're planning on contributing join our channel on slack. We have a slack channel for DeepReader at RCOS.slack.com, please email madisonawheeler@gmail.com or contact any other contributors to be added to the slack. If no issues are open feel free to contribute in smaller ways such as fixing spelling errors or adding documentation. You could also fork your own version of DeepReader to add anything you'd like, if there are any features you think should be added or any issues you see we encourage you to post them in the slack.
+
+
+## **License**
+
+https://github.com/shanalily/DeepReader/blob/master/LICENSE
