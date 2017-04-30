@@ -21,6 +21,10 @@ LIBS += -L/usr/lib -lpoppler-qt5
 
 ### Mac OSX and Windows
 
+Currently haven't been able to get a developer version working on these OS's.
+
+First steps are installing Qt Creator https://www.qt.io/download/ and Poppler qt5 https://people.freedesktop.org/%7Eaacid/docs/qt5/
+
 ## General Rules and Guidelines
 
 All modifications to the DeepReader code should follow the provided style guide. 
