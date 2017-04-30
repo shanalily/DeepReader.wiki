@@ -29,7 +29,7 @@ First steps are installing Qt Creator https://www.qt.io/download/ and Poppler qt
 
 All modifications to the DeepReader code should follow the provided style guide.
 
-All derivative works should be covered under the current Open Source license. 
+Any derivative versions of DeepReader must follow the guidelines of the GPL license, and be distributed under it.
 
 If you find a bug or have a contribution to make, please submit a pull request and we will review and merge it.
 
