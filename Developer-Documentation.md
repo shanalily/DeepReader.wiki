@@ -1,1 +1,1 @@
-This is developer documentation
+All modifications to the DeepReader code should follow the provided style guide. 
