@@ -1,7 +1,7 @@
 ## Installing Developer Environment
 
 ### Linux
-~~~
+```
 // install using https://poppler.freedesktop.org/
 // install latest release, 0.52.0, and poppler encoding data
 cd poppler-0.52.0
@@ -17,7 +17,7 @@ INCLUDEPATH += /usr/include/poppler/qt5
 LIBS += -L/usr/lib -lpoppler-qt5
 // I got these lines from https://doc.qt.io/archives/qq/qq27-poppler.html
 // then #include <poppler-qt5.h> in main C++ file
-~~~
+```
 
 ### Mac OSX and Windows
 
@@ -33,4 +33,18 @@ All derivative works should be covered under the current Open Source license.
 
 If you find a bug or have a contribution to make, please submit a pull request and we will review and merge it.
 
-## Function Overview and Explanation
+## Functionality Overview and Explanation
+
+### Checking for good notes
+`goodNotes()`
+* Parses the current written notes, and checks there are enough based on the number of words on the page
+
+`relevantNotes()`
+* Checks the amount of "relevant" words in the notes based on similar unique, non-common words between the notes and words on the page
+
+### Timer functionality
+`on_actionStart_triggered()`
+* Driver function to start a timer using QTimer
+
+`setTimerDisplay()`
+* Updates the timer display with current amount of time left
