@@ -5,3 +5,4 @@
 * Use spaces around operators and after commas.
 * No spaces after (,[ or before ),].
 * Each file must end with a new line.
+* Single line comments should consist of two backslashes, a space, and then the comment. 
