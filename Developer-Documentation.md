@@ -27,6 +27,10 @@ First steps are installing Qt Creator https://www.qt.io/download/ and Poppler qt
 
 ## General Rules and Guidelines
 
-All modifications to the DeepReader code should follow the provided style guide. 
+All modifications to the DeepReader code should follow the provided style guide.
 
-If you find a bug or have a contribution to make, please submit a pull request and we will merge it. 
+All derivative works should be covered under the current Open Source license. 
+
+If you find a bug or have a contribution to make, please submit a pull request and we will review and merge it.
+
+## Function Overview and Explanation
