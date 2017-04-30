@@ -5,6 +5,3 @@
 
 
 # Using the Application
-
-
-Any derivative versions of DeepReader must follow the guidelines of the GPL license, and be distributed under it.
