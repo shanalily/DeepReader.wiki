@@ -1,1 +1,1 @@
-This is user documentation
+Any derivative versions of DeepReader must follow the guidelines of the GPL license.
