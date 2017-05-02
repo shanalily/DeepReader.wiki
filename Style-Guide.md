@@ -1,4 +1,4 @@
-* Use tabs with a 4 space indent.
+* Use 4 spaces as indentation.
 * There must be a space between if, else if, for, while, etc statements and the first parentheses. 
 * The first bracket of a block goes on the same line as the statement.
 * Each line of code is of readable length. No more than 100 characters. 
