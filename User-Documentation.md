@@ -5,3 +5,6 @@
 
 
 # Using the Application
+
+* To open a pdf go to File->Open Document.
+* To open previously used text, go to File->Open Text File.
