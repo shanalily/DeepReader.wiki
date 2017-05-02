@@ -8,7 +8,7 @@ DeepReader, initially created as a CSCI2963 project, is an application that incr
 
 ## **How do I run DeepReader?**
 
-Download [Qt Creator version 4.5](https://www.qt.io/download/) and [Poppler Qt5](https://people.freedesktop.org/~aacid/docs/qt5/). From there open all files in the DeepReader folder and hit the run button. A executable that's easier to run is coming soon within the next month!
+Download [Qt Creator version 4.5](https://www.qt.io/download/), which works with Qt5, and [Poppler Qt5](https://people.freedesktop.org/~aacid/docs/qt5/). From there open all files in the DeepReader folder and hit the run button. A executable that's easier to run is coming soon within the next month!
 
 
 ## **How can you contribute?**
